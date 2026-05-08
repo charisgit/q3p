@@ -32,7 +32,7 @@ interface TickerBarUIProps {
   allAvailableSymbols: string[];
 
   // Modal handlers
-  onModalOverlayClick: () => void;
+  onModalOverlayClick: (e: React.MouseEvent) => void;
   onSymbolToggle: (symbol: string) => void;
   onModalClose: () => void;
   onModalDone: () => void;
